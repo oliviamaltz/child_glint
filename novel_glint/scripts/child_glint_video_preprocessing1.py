@@ -25,10 +25,10 @@ import pandas as pd
 # ---------------------------------------------------------------------
 # EDIT THESE PATHS IF NEEDED
 # ---------------------------------------------------------------------
-CSV_PATH      = "/zpool/vladlab/data_drive/child_glint_data/novel_glint/Abracadabra--This-is-new-_all-demographic-snapshots_novel_official_02_05_26.csv"
-RAW_WEBM_DIR  = "/zpool/vladlab/data_drive/child_glint_data/novel_glint/videos"
-OUT_WEBM_ROOT = "/zpool/vladlab/data_drive/child_glint_data/novel_glint/videos/webm"
-OUT_MP4_ROOT  = "/zpool/vladlab/data_drive/child_glint_data/novel_glint/videos/mp4"
+CSV_PATH      = "/zpool/vladlab/data_drive/child_glint_data/child_glint_protected/novel_glint/demographic_data/Abracadabra--This-is-new-_all-demographic-snapshots_novel_official_02_24_26.csv"
+RAW_WEBM_DIR  = "/zpool/vladlab/data_drive/child_glint_data/child_glint_protected/novel_glint/videos/added_02_24_26"
+OUT_WEBM_ROOT = "/zpool/vladlab/data_drive/child_glint_data/child_glint_protected/novel_glint/videos/added_02_24_26/webm"
+OUT_MP4_ROOT  = "/zpool/vladlab/data_drive/child_glint_data/child_glint_protected/novel_glint/videos/added_02_24_26/mp4"
 
 EVENT_TO_SUBDIR = {
     "video-consent": "consent",

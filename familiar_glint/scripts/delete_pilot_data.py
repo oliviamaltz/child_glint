@@ -2,8 +2,8 @@ import pandas as pd
 from pathlib import Path
 
 # -------- EDIT THESE PATHS --------
-INPUT_CSV  = Path("/zpool/vladlab/data_drive/child_glint_data/familiar_glint/results/Abracadabra--What-is-this-now-_all-responses-identifiable_familiar_official_5yo_02_06_26.csv")
-OUTPUT_CSV = Path("/zpool/vladlab/data_drive/child_glint_data/familiar_glint/results/Abracadabra--What-is-this-now-_all-responses-identifiable_familiar_official_5yo_02_06_26.csv")
+INPUT_CSV  = Path("/zpool/vladlab/data_drive/child_glint_data/child_glint_protected/familiar_glint/results_raw/Abracadabra--What-is-this-now-_all-responses-identifiable_familiar_official_all_02_24_26.csv")
+OUTPUT_CSV = Path("/zpool/vladlab/data_drive/child_glint_data/child_glint_protected/familiar_glint/results_raw/Abracadabra--What-is-this-now-_all-responses-identifiable_familiar_official_5yo_02_24_26.csv")
 
 # -------- EDIT THIS LIST --------
 EXCLUDE_CHILD_HASHIDS = {

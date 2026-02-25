@@ -3,8 +3,8 @@ import pandas as pd
 from pathlib import Path
 
 # ======== EDIT THESE PATHS =========
-DEMO_CSV   = Path("/zpool/vladlab/data_drive/child_glint_data/novel_glint/Abracadabra--This-is-new-_all-demographic-snapshots_novel_official_02_05_26.csv")
-VIDEO_ROOT = Path("/zpool/vladlab/data_drive/child_glint_data/novel_glint/videos") 
+DEMO_CSV   = Path("/zpool/vladlab/data_drive/child_glint_data/child_glint_protected/novel_glint/demographic_data/Abracadabra--This-is-new-_all-demographic-snapshots_novel_official_02_24_26.csv")
+VIDEO_ROOT = Path("/zpool/vladlab/data_drive/child_glint_data/child_glint_protected/novel_glint/videos/added_02_24_26") 
 # ===================================
 
 UUID_COL = "response__uuid"
